@@ -120,7 +120,7 @@ Check the download: run the command below and compare the result with `49e1413d7
 shasum -a 256 setup.dmg
 ```
 
-### Linux
+### Linux.
 Manual install (no quick install command for this file):
 1. Download <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-linux.zip">myce-wallet-v3.0.5-linux.zip</a>.
 2. Extract the ZIP archive to a folder you control.
