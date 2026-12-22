@@ -36,7 +36,7 @@ The wallet shows your balance and history, sends YCE to an address you checked, 
 
 The MYCE chain behind the wallet uses Scrypt, adds a block about every 60 seconds, has a 6-hour staking age, 100,000 YCE masternode collateral and a maximum supply of 250,000,000 YCE. The wallet reads that chain, so the current release v3.0.5 is the right base for every task described here.
 
-## Wallet tasks, guide by guide
+## Wallet tasks, guide by guide,
 
 Start with the [MYCE WALLET download guide](https://github.com/myce-network/myce-wallet-guide/blob/HEAD/myce-wallet-download.md) to pick the file for your platform, and check the SHA-256 value before you run it. The [MYCE WALLET requirements page](https://github.com/myce-network/myce-wallet-guide/blob/HEAD/myce-wallet-requirements.md) lists the system each file needs: Windows 10 (1909) or later in 64-bit, macOS 12 or later, and x64 Linux with Ubuntu 20.04 or later.
 
