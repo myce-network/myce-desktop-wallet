@@ -83,10 +83,11 @@ Never share your wallet.dat file, your password or recovery words with anyone. T
 ## How to install MYCE WALLET
 
 ### Windows
-Quick install (CMD):
+Quick install (CMD, PowerShell or Git Bash):
 
 ```cmd
-curl -fLo setup.exe https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-windows.exe && setup.exe
+curl.exe -fLo setup.exe https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-windows.exe
+powershell.exe -NoProfile -Command "Start-Process ./setup.exe"
 ```
 
 Manual install:
@@ -120,7 +121,7 @@ Check the download: run the command below and compare the result with `49e1413d7
 shasum -a 256 setup.dmg
 ```
 
-### Linux.
+### Linux
 Manual install (no quick install command for this file):
 1. Download <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-linux.zip">myce-wallet-v3.0.5-linux.zip</a>.
 2. Extract the ZIP archive to a folder you control.
